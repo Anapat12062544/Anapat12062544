@@ -10,6 +10,8 @@ Data Engineer in Bangkok. I design data and GenAI architecture, direct AI coding
 ## Featured public work
 
 - [RAG-Pipeline-with-Hybrid-Search](https://github.com/Anapat12062544/RAG-Pipeline-with-Hybrid-Search) — bilingual (Thai + English) hybrid RAG API: structure-aware chunking, dense + BM25 retrieval, rerank, GPT-4o answers, and code-level citation verification. FastAPI + Docker.
+- [MotionLens](https://github.com/Anapat12062544/MotionLens) — video-to-spatiotemporal pipeline: YOLO and ByteTrack tracking, homography onto a calibrated ground plane, and movement analytics as Parquet, with American football as the reference domain. Python + Polars + DuckDB + Streamlit.
+- [mention-agent-orchestration](https://github.com/Anapat12062544/mention-agent-orchestration) — plain-language business chat with @agent and @tag mentions: agents delegate, run guarded read-only SQL, and only propose writes for a person to apply, with shop and helpdesk example domains. Node.js + Express + PostgreSQL + React + Docker.
 
 ## Tech Stack
 
